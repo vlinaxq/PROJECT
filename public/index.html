@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewsPulse</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div>
+          <h1>NewsPulse</h1>
+          <p class="subtitle">Поиск новостей и сохранение избранного в браузере.</p>
+        </div>
+      </header>
+
+      <div class="search-panel">
+        <input id="searchInput" placeholder="Введите тему для поиска" />
+        <button id="searchBtn">Найти</button>
+      </div>
+
+      <div id="errorMessage" class="message"></div>
+
+      <section>
+        <h2>Результаты</h2>
+        <div id="newsContainer"></div>
+      </section>
+
+      <section>
+        <h2>Избранное</h2>
+        <div id="savedContainer"></div>
+      </section>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
